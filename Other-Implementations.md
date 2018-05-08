@@ -13,6 +13,7 @@
 * [what_methods](https://rubygems.org/gems/what_methods) - determine what methods can be called on an object that return a given value
 
 ---
+
 # Haskell
 
 * [Hoogle](https://www.haskell.org/hoogle/) - search Haskell libraries by approximate type signature
@@ -20,3 +21,7 @@
 # Python
 
 * [dbravender/methodfinder](https://github.com/dbravender/methodfinder) - a methodfinder for Python that understands side-effects
+
+# Squeak
+
+* [Method Finder](http://wiki.squeak.org/squeak/1916) - a development tool to help find Method Statements in the Squeak image
