@@ -1,1 +1,1 @@
-Welcome to the methodfinder wiki!
+* [Other Implementations](https://github.com/citizen428/methodfinder/wiki/Other-Implementations) - a list of related projects in Ruby and other languages
