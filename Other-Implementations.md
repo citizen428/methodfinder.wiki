@@ -9,7 +9,7 @@
 
 ## Gems
 
-* [irbtools](https://rubygems.org/gems/irbtools) - a collection of tools to make IRB more productive (includes [methodfinder](https://github.com/citizen428/methodfinder))
+* [irbtools](https://rubygems.org/gems/irbtools) - a collection of tools to make IRB more productive (includes [methodfinder](https://rubygems.org/gems/methodfinder))
 * [method_finder](https://rubygems.org/gems/method_finder) - a clone of the MethodFinder functionality of Smalltalk
 * [suggest_rb](https://rubygems.org/gems/suggest_rb) - tells you which method does the thing you want to do
 * [what_methods](https://rubygems.org/gems/what_methods) - determine what methods can be called on an object that return a given value
